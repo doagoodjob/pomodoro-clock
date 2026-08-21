@@ -4,6 +4,8 @@ import { fileURLToPath, URL } from 'node:url'
 
 // Vite 配置:启用 Vue3 插件,设置路径别名 @ -> src,本地 dev server 端口 5173
 export default defineConfig({
+  // GitHub Pages 部署:相对路径 base,使资源能在任意子路径(如 /pomodoro-clock/)下正常加载
+  base: './',
   plugins: [vue()],
   resolve: {
     alias: {
